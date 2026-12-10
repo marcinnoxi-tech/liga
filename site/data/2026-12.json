@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-09T00:20:54.977Z",
+ "updated": "2026-12-10T02:15:47.716Z",
  "players": [
   {
    "id": 343,
@@ -129,9 +129,9 @@
    "kontuzja": false
   },
   {
-   "id": 306,
-   "nazwisko": "Cegielski",
-   "imie": "Wojtek",
+   "id": 269,
+   "nazwisko": "Mazurek",
+   "imie": "Sebastian",
    "grupa": 100,
    "kontuzja": false
   },
@@ -157,9 +157,9 @@
    "kontuzja": true
   },
   {
-   "id": 512,
-   "nazwisko": "Herod",
-   "imie": "Piotr",
+   "id": 306,
+   "nazwisko": "Cegielski",
+   "imie": "Wojtek",
    "grupa": 100,
    "kontuzja": false
   },
@@ -185,9 +185,9 @@
    "kontuzja": false
   },
   {
-   "id": 269,
-   "nazwisko": "Mazurek",
-   "imie": "Sebastian",
+   "id": 512,
+   "nazwisko": "Herod",
+   "imie": "Piotr",
    "grupa": 100,
    "kontuzja": false
   },
@@ -1485,6 +1485,78 @@
     5,
     3,
     13
+   ]
+  },
+  {
+   "id": 10964,
+   "data": "2026-12-09",
+   "a": 186,
+   "b": 286,
+   "wa": 0,
+   "wb": 5,
+   "pa": 5,
+   "pb": 100,
+   "sa": [
+    7,
+    11,
+    7,
+    6,
+    14
+   ],
+   "sb": [
+    11,
+    13,
+    11,
+    11,
+    16
+   ]
+  },
+  {
+   "id": 10965,
+   "data": "2026-12-09",
+   "a": 269,
+   "b": 513,
+   "wa": 1,
+   "wb": 4,
+   "pa": 20,
+   "pb": 80,
+   "sa": [
+    12,
+    7,
+    11,
+    4,
+    5
+   ],
+   "sb": [
+    14,
+    11,
+    9,
+    11,
+    11
+   ]
+  },
+  {
+   "id": 10966,
+   "data": "2026-12-09",
+   "a": 521,
+   "b": 421,
+   "wa": 2,
+   "wb": 3,
+   "pa": 28,
+   "pb": 42,
+   "sa": [
+    11,
+    5,
+    11,
+    7,
+    6
+   ],
+   "sb": [
+    9,
+    11,
+    5,
+    11,
+    11
    ]
   }
  ]
