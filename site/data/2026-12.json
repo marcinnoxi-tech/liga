@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-10T02:15:47.716Z",
+ "updated": "2026-12-10T17:13:22.784Z",
  "players": [
   {
    "id": 343,
@@ -80,9 +80,9 @@
    "kontuzja": false
   },
   {
-   "id": 233,
-   "nazwisko": "Sławęcki",
-   "imie": "Kamil",
+   "id": 306,
+   "nazwisko": "Cegielski",
+   "imie": "Wojtek",
    "grupa": 100,
    "kontuzja": false
   },
@@ -129,9 +129,9 @@
    "kontuzja": false
   },
   {
-   "id": 269,
-   "nazwisko": "Mazurek",
-   "imie": "Sebastian",
+   "id": 233,
+   "nazwisko": "Sławęcki",
+   "imie": "Kamil",
    "grupa": 100,
    "kontuzja": false
   },
@@ -157,9 +157,9 @@
    "kontuzja": true
   },
   {
-   "id": 306,
-   "nazwisko": "Cegielski",
-   "imie": "Wojtek",
+   "id": 269,
+   "nazwisko": "Mazurek",
+   "imie": "Sebastian",
    "grupa": 100,
    "kontuzja": false
   },
@@ -206,9 +206,9 @@
    "kontuzja": false
   },
   {
-   "id": 370,
-   "nazwisko": "Kaniowski",
-   "imie": "Mariusz",
+   "id": 319,
+   "nazwisko": "Złocki",
+   "imie": "Damian",
    "grupa": 80,
    "kontuzja": false
   },
@@ -234,17 +234,17 @@
    "kontuzja": false
   },
   {
-   "id": 319,
-   "nazwisko": "Złocki",
-   "imie": "Damian",
-   "grupa": 80,
-   "kontuzja": false
-  },
-  {
    "id": 511,
    "nazwisko": "Musialik",
    "imie": "Paweł",
    "grupa": 100,
+   "kontuzja": false
+  },
+  {
+   "id": 370,
+   "nazwisko": "Kaniowski",
+   "imie": "Mariusz",
+   "grupa": 80,
    "kontuzja": false
   },
   {
@@ -1557,6 +1557,78 @@
     5,
     11,
     11
+   ]
+  },
+  {
+   "id": 10967,
+   "data": "2026-12-10",
+   "a": 264,
+   "b": 306,
+   "wa": 2,
+   "wb": 3,
+   "pa": 40,
+   "pb": 60,
+   "sa": [
+    11,
+    8,
+    8,
+    11,
+    12
+   ],
+   "sb": [
+    9,
+    11,
+    11,
+    13,
+    10
+   ]
+  },
+  {
+   "id": 10968,
+   "data": "2026-12-10",
+   "a": 516,
+   "b": 474,
+   "wa": 2,
+   "wb": 3,
+   "pa": 32,
+   "pb": 48,
+   "sa": [
+    9,
+    9,
+    8,
+    11,
+    11
+   ],
+   "sb": [
+    11,
+    11,
+    11,
+    6,
+    7
+   ]
+  },
+  {
+   "id": 10969,
+   "data": "2026-12-10",
+   "a": 319,
+   "b": 449,
+   "wa": 4,
+   "wb": 1,
+   "pa": 64,
+   "pb": 16,
+   "sa": [
+    11,
+    8,
+    11,
+    13,
+    11
+   ],
+   "sb": [
+    5,
+    11,
+    6,
+    11,
+    8
    ]
   }
  ]
