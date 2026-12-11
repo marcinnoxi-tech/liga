@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-10T17:13:22.784Z",
+ "updated": "2026-12-11T08:32:16.411Z",
  "players": [
   {
    "id": 343,
@@ -45,9 +45,9 @@
    "kontuzja": false
   },
   {
-   "id": 264,
-   "nazwisko": "Lau",
-   "imie": "Oskar",
+   "id": 233,
+   "nazwisko": "Sławęcki",
+   "imie": "Kamil",
    "grupa": 100,
    "kontuzja": false
   },
@@ -80,13 +80,6 @@
    "kontuzja": false
   },
   {
-   "id": 306,
-   "nazwisko": "Cegielski",
-   "imie": "Wojtek",
-   "grupa": 100,
-   "kontuzja": false
-  },
-  {
    "id": 5099,
    "nazwisko": "Skucha",
    "imie": "Łukasz",
@@ -105,6 +98,13 @@
    "nazwisko": "Wojtaszewski",
    "imie": "Rafał",
    "grupa": 60,
+   "kontuzja": false
+  },
+  {
+   "id": 269,
+   "nazwisko": "Mazurek",
+   "imie": "Sebastian",
+   "grupa": 100,
    "kontuzja": false
   },
   {
@@ -129,9 +129,9 @@
    "kontuzja": false
   },
   {
-   "id": 233,
-   "nazwisko": "Sławęcki",
-   "imie": "Kamil",
+   "id": 264,
+   "nazwisko": "Lau",
+   "imie": "Oskar",
    "grupa": 100,
    "kontuzja": false
   },
@@ -157,9 +157,9 @@
    "kontuzja": true
   },
   {
-   "id": 269,
-   "nazwisko": "Mazurek",
-   "imie": "Sebastian",
+   "id": 306,
+   "nazwisko": "Cegielski",
+   "imie": "Wojtek",
    "grupa": 100,
    "kontuzja": false
   },
@@ -192,6 +192,13 @@
    "kontuzja": false
   },
   {
+   "id": 522,
+   "nazwisko": "Jurczak",
+   "imie": "Łukasz",
+   "grupa": 70,
+   "kontuzja": false
+  },
+  {
    "id": 519,
    "nazwisko": "Rzadkowski",
    "imie": "Klaudiusz",
@@ -199,17 +206,17 @@
    "kontuzja": false
   },
   {
-   "id": 517,
-   "nazwisko": "Matyja",
-   "imie": "Katarzyna",
-   "grupa": 70,
-   "kontuzja": false
-  },
-  {
    "id": 319,
    "nazwisko": "Złocki",
    "imie": "Damian",
    "grupa": 80,
+   "kontuzja": false
+  },
+  {
+   "id": 460,
+   "nazwisko": "Bekus",
+   "imie": "Radosław",
+   "grupa": 100,
    "kontuzja": false
   },
   {
@@ -227,20 +234,6 @@
    "kontuzja": false
   },
   {
-   "id": 447,
-   "nazwisko": "Zbytniewska",
-   "imie": "Anna",
-   "grupa": 70,
-   "kontuzja": false
-  },
-  {
-   "id": 511,
-   "nazwisko": "Musialik",
-   "imie": "Paweł",
-   "grupa": 100,
-   "kontuzja": false
-  },
-  {
    "id": 370,
    "nazwisko": "Kaniowski",
    "imie": "Mariusz",
@@ -248,24 +241,10 @@
    "kontuzja": false
   },
   {
-   "id": 460,
-   "nazwisko": "Bekus",
-   "imie": "Radosław",
-   "grupa": 100,
-   "kontuzja": false
-  },
-  {
-   "id": 418,
-   "nazwisko": "Praczkiewicz",
-   "imie": "Urszula",
+   "id": 5093,
+   "nazwisko": "Kuzia",
+   "imie": "Kamila",
    "grupa": 70,
-   "kontuzja": false
-  },
-  {
-   "id": 90,
-   "nazwisko": "Brodowski",
-   "imie": "Arek",
-   "grupa": 90,
    "kontuzja": false
   },
   {
@@ -276,6 +255,20 @@
    "kontuzja": false
   },
   {
+   "id": 90,
+   "nazwisko": "Brodowski",
+   "imie": "Arek",
+   "grupa": 90,
+   "kontuzja": false
+  },
+  {
+   "id": 511,
+   "nazwisko": "Musialik",
+   "imie": "Paweł",
+   "grupa": 100,
+   "kontuzja": false
+  },
+  {
    "id": 523,
    "nazwisko": "Skinderowicz",
    "imie": "Jakub",
@@ -283,24 +276,17 @@
    "kontuzja": true
   },
   {
-   "id": 252,
-   "nazwisko": "Jędryka",
-   "imie": "Krzysztof",
+   "id": 517,
+   "nazwisko": "Matyja",
+   "imie": "Katarzyna",
    "grupa": 70,
    "kontuzja": false
   },
   {
-   "id": 126,
-   "nazwisko": "Koch",
-   "imie": "Mateusz",
-   "grupa": 100,
-   "kontuzja": false
-  },
-  {
-   "id": 525,
-   "nazwisko": "Andrzej",
-   "imie": "Podgórski",
-   "grupa": 60,
+   "id": 447,
+   "nazwisko": "Zbytniewska",
+   "imie": "Anna",
+   "grupa": 70,
    "kontuzja": false
   },
   {
@@ -311,11 +297,39 @@
    "kontuzja": false
   },
   {
+   "id": 126,
+   "nazwisko": "Koch",
+   "imie": "Mateusz",
+   "grupa": 100,
+   "kontuzja": false
+  },
+  {
    "id": 225,
    "nazwisko": "Gajda",
    "imie": "Wojciech",
    "grupa": 90,
    "kontuzja": false
+  },
+  {
+   "id": 525,
+   "nazwisko": "Andrzej",
+   "imie": "Podgórski",
+   "grupa": 60,
+   "kontuzja": false
+  },
+  {
+   "id": 297,
+   "nazwisko": "Fałek",
+   "imie": "Wojciech",
+   "grupa": 90,
+   "kontuzja": false
+  },
+  {
+   "id": 5095,
+   "nazwisko": "Skotnicki",
+   "imie": "Oskar",
+   "grupa": 0,
+   "kontuzja": true
   },
   {
    "id": 223,
@@ -325,10 +339,10 @@
    "kontuzja": false
   },
   {
-   "id": 259,
-   "nazwisko": "Jastrzębski",
-   "imie": "Adam",
-   "grupa": 100,
+   "id": 418,
+   "nazwisko": "Praczkiewicz",
+   "imie": "Urszula",
+   "grupa": 70,
    "kontuzja": false
   },
   {
@@ -339,10 +353,10 @@
    "kontuzja": true
   },
   {
-   "id": 297,
-   "nazwisko": "Fałek",
-   "imie": "Wojciech",
-   "grupa": 90,
+   "id": 259,
+   "nazwisko": "Jastrzębski",
+   "imie": "Adam",
+   "grupa": 100,
    "kontuzja": false
   },
   {
@@ -353,11 +367,32 @@
    "kontuzja": false
   },
   {
-   "id": 5095,
-   "nazwisko": "Skotnicki",
-   "imie": "Oskar",
-   "grupa": 0,
-   "kontuzja": true
+   "id": 270,
+   "nazwisko": "Spławski",
+   "imie": "Tomasz",
+   "grupa": 80,
+   "kontuzja": false
+  },
+  {
+   "id": 252,
+   "nazwisko": "Jędryka",
+   "imie": "Krzysztof",
+   "grupa": 70,
+   "kontuzja": false
+  },
+  {
+   "id": 258,
+   "nazwisko": "Jarosiński",
+   "imie": "Marcin",
+   "grupa": 100,
+   "kontuzja": false
+  },
+  {
+   "id": 509,
+   "nazwisko": "Górny",
+   "imie": "Kamil",
+   "grupa": 80,
+   "kontuzja": false
   },
   {
    "id": 412,
@@ -370,41 +405,6 @@
    "id": 518,
    "nazwisko": "Bochniak",
    "imie": "Andrzej",
-   "grupa": 70,
-   "kontuzja": false
-  },
-  {
-   "id": 258,
-   "nazwisko": "Jarosiński",
-   "imie": "Marcin",
-   "grupa": 100,
-   "kontuzja": false
-  },
-  {
-   "id": 270,
-   "nazwisko": "Spławski",
-   "imie": "Tomasz",
-   "grupa": 80,
-   "kontuzja": false
-  },
-  {
-   "id": 509,
-   "nazwisko": "Górny",
-   "imie": "Kamil",
-   "grupa": 80,
-   "kontuzja": false
-  },
-  {
-   "id": 522,
-   "nazwisko": "Jurczak",
-   "imie": "Łukasz",
-   "grupa": 70,
-   "kontuzja": false
-  },
-  {
-   "id": 5093,
-   "nazwisko": "Kuzia",
-   "imie": "Kamila",
    "grupa": 70,
    "kontuzja": false
   },
@@ -1629,6 +1629,126 @@
     6,
     11,
     8
+   ]
+  },
+  {
+   "id": 10970,
+   "data": "2026-12-10",
+   "a": 269,
+   "b": 512,
+   "wa": 5,
+   "wb": 0,
+   "pa": 110,
+   "pb": 5,
+   "sa": [
+    11,
+    12,
+    11,
+    11,
+    11
+   ],
+   "sb": [
+    4,
+    10,
+    3,
+    1,
+    8
+   ]
+  },
+  {
+   "id": 10971,
+   "data": "2026-12-10",
+   "a": 5093,
+   "b": 522,
+   "wa": 1,
+   "wb": 4,
+   "pa": 14,
+   "pb": 56,
+   "sa": [
+    11,
+    7,
+    8,
+    3,
+    6
+   ],
+   "sb": [
+    7,
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": 10972,
+   "data": "2026-12-10",
+   "a": 5093,
+   "b": 521,
+   "wa": 1,
+   "wb": 4,
+   "pa": 14,
+   "pb": 56,
+   "sa": [
+    11,
+    3,
+    5,
+    6,
+    3
+   ],
+   "sb": [
+    8,
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": 10973,
+   "data": "2026-12-10",
+   "a": 460,
+   "b": 513,
+   "wa": 2,
+   "wb": 3,
+   "pa": 40,
+   "pb": 60,
+   "sa": [
+    11,
+    11,
+    9,
+    9,
+    9
+   ],
+   "sb": [
+    9,
+    9,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": 10974,
+   "data": "2026-12-10",
+   "a": 511,
+   "b": 233,
+   "wa": 0,
+   "wb": 5,
+   "pa": 5,
+   "pb": 110,
+   "sa": [
+    10,
+    9,
+    12,
+    7,
+    5
+   ],
+   "sb": [
+    2,
+    11,
+    14,
+    11,
+    11
    ]
   }
  ]
