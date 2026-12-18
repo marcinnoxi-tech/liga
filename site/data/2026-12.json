@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-17T23:27:45.891Z",
+ "updated": "2026-12-18T15:34:13.423Z",
  "players": [
   {
    "id": 343,
@@ -234,17 +234,17 @@
    "kontuzja": false
   },
   {
-   "id": 370,
-   "nazwisko": "Kaniowski",
-   "imie": "Mariusz",
-   "grupa": 80,
-   "kontuzja": false
-  },
-  {
    "id": 520,
    "nazwisko": "Jankowicz",
    "imie": "Katarzyna",
    "grupa": 60,
+   "kontuzja": false
+  },
+  {
+   "id": 370,
+   "nazwisko": "Kaniowski",
+   "imie": "Mariusz",
+   "grupa": 80,
    "kontuzja": false
   },
   {
@@ -262,18 +262,18 @@
    "kontuzja": false
   },
   {
-   "id": 512,
-   "nazwisko": "Herod",
-   "imie": "Piotr",
-   "grupa": 100,
-   "kontuzja": false
-  },
-  {
    "id": 523,
    "nazwisko": "Skinderowicz",
    "imie": "Jakub",
    "grupa": 60,
    "kontuzja": true
+  },
+  {
+   "id": 512,
+   "nazwisko": "Herod",
+   "imie": "Piotr",
+   "grupa": 100,
+   "kontuzja": false
   },
   {
    "id": 516,
@@ -290,10 +290,10 @@
    "kontuzja": false
   },
   {
-   "id": 5093,
-   "nazwisko": "Kuzia",
-   "imie": "Kamila",
-   "grupa": 70,
+   "id": 514,
+   "nazwisko": "Szafraniec",
+   "imie": "Piotr",
+   "grupa": 90,
    "kontuzja": false
   },
   {
@@ -304,13 +304,6 @@
    "kontuzja": false
   },
   {
-   "id": 514,
-   "nazwisko": "Szafraniec",
-   "imie": "Piotr",
-   "grupa": 90,
-   "kontuzja": false
-  },
-  {
    "id": 449,
    "nazwisko": "Kuczera",
    "imie": "Daniel",
@@ -318,9 +311,9 @@
    "kontuzja": false
   },
   {
-   "id": 518,
-   "nazwisko": "Bochniak",
-   "imie": "Andrzej",
+   "id": 517,
+   "nazwisko": "Matyja",
+   "imie": "Katarzyna",
    "grupa": 70,
    "kontuzja": false
   },
@@ -332,18 +325,18 @@
    "kontuzja": false
   },
   {
+   "id": 5093,
+   "nazwisko": "Kuzia",
+   "imie": "Kamila",
+   "grupa": 70,
+   "kontuzja": false
+  },
+  {
    "id": 126,
    "nazwisko": "Koch",
    "imie": "Mateusz",
    "grupa": 100,
    "kontuzja": false
-  },
-  {
-   "id": 524,
-   "nazwisko": "Zięć",
-   "imie": "Julia",
-   "grupa": 0,
-   "kontuzja": true
   },
   {
    "id": 5094,
@@ -367,9 +360,16 @@
    "kontuzja": false
   },
   {
-   "id": 517,
-   "nazwisko": "Matyja",
-   "imie": "Katarzyna",
+   "id": 524,
+   "nazwisko": "Zięć",
+   "imie": "Julia",
+   "grupa": 0,
+   "kontuzja": true
+  },
+  {
+   "id": 518,
+   "nazwisko": "Bochniak",
+   "imie": "Andrzej",
    "grupa": 70,
    "kontuzja": false
   },
@@ -2586,6 +2586,30 @@
     6,
     11,
     11
+   ]
+  },
+  {
+   "id": 11010,
+   "data": "2026-12-18",
+   "a": 521,
+   "b": 517,
+   "wa": 3,
+   "wb": 2,
+   "pa": 42,
+   "pb": 28,
+   "sa": [
+    11,
+    13,
+    8,
+    9,
+    11
+   ],
+   "sb": [
+    8,
+    11,
+    11,
+    11,
+    5
    ]
   }
  ]
