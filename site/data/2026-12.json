@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-21T19:28:42.987Z",
+ "updated": "2026-12-22T01:45:28.958Z",
  "players": [
   {
    "id": 469,
@@ -17,9 +17,9 @@
    "kontuzja": false
   },
   {
-   "id": 513,
-   "nazwisko": "Grzesikowski",
-   "imie": "Bartek",
+   "id": 233,
+   "nazwisko": "Sławęcki",
+   "imie": "Kamil",
    "grupa": 100,
    "kontuzja": false
   },
@@ -52,9 +52,9 @@
    "kontuzja": false
   },
   {
-   "id": 233,
-   "nazwisko": "Sławęcki",
-   "imie": "Kamil",
+   "id": 513,
+   "nazwisko": "Grzesikowski",
+   "imie": "Bartek",
    "grupa": 100,
    "kontuzja": false
   },
@@ -80,9 +80,9 @@
    "kontuzja": false
   },
   {
-   "id": 511,
-   "nazwisko": "Musialik",
-   "imie": "Paweł",
+   "id": 306,
+   "nazwisko": "Cegielski",
+   "imie": "Wojtek",
    "grupa": 100,
    "kontuzja": false
   },
@@ -129,17 +129,17 @@
    "kontuzja": false
   },
   {
+   "id": 511,
+   "nazwisko": "Musialik",
+   "imie": "Paweł",
+   "grupa": 100,
+   "kontuzja": false
+  },
+  {
    "id": 510,
    "nazwisko": "Lamprecht",
    "imie": "Łukasz",
    "grupa": 60,
-   "kontuzja": false
-  },
-  {
-   "id": 264,
-   "nazwisko": "Lau",
-   "imie": "Oskar",
-   "grupa": 100,
    "kontuzja": false
   },
   {
@@ -157,17 +157,17 @@
    "kontuzja": true
   },
   {
-   "id": 306,
-   "nazwisko": "Cegielski",
-   "imie": "Wojtek",
-   "grupa": 100,
-   "kontuzja": false
-  },
-  {
    "id": 482,
    "nazwisko": "Duda",
    "imie": "Mariusz",
    "grupa": 70,
+   "kontuzja": false
+  },
+  {
+   "id": 264,
+   "nazwisko": "Lau",
+   "imie": "Oskar",
+   "grupa": 100,
    "kontuzja": false
   },
   {
@@ -290,13 +290,6 @@
    "kontuzja": false
   },
   {
-   "id": 449,
-   "nazwisko": "Kuczera",
-   "imie": "Daniel",
-   "grupa": 80,
-   "kontuzja": false
-  },
-  {
    "id": 514,
    "nazwisko": "Szafraniec",
    "imie": "Piotr",
@@ -311,10 +304,24 @@
    "kontuzja": false
   },
   {
+   "id": 509,
+   "nazwisko": "Górny",
+   "imie": "Kamil",
+   "grupa": 80,
+   "kontuzja": false
+  },
+  {
    "id": 259,
    "nazwisko": "Jastrzębski",
    "imie": "Adam",
    "grupa": 100,
+   "kontuzja": false
+  },
+  {
+   "id": 449,
+   "nazwisko": "Kuczera",
+   "imie": "Daniel",
+   "grupa": 80,
    "kontuzja": false
   },
   {
@@ -344,13 +351,6 @@
    "imie": "Julia",
    "grupa": 0,
    "kontuzja": true
-  },
-  {
-   "id": 509,
-   "nazwisko": "Górny",
-   "imie": "Kamil",
-   "grupa": 80,
-   "kontuzja": false
   },
   {
    "id": 5094,
@@ -3042,6 +3042,78 @@
     5,
     4,
     7
+   ]
+  },
+  {
+   "id": 11029,
+   "data": "2026-12-21",
+   "a": 460,
+   "b": 306,
+   "wa": 0,
+   "wb": 5,
+   "pa": 5,
+   "pb": 110,
+   "sa": [
+    4,
+    6,
+    4,
+    4,
+    7
+   ],
+   "sb": [
+    11,
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": 11030,
+   "data": "2026-12-21",
+   "a": 233,
+   "b": 269,
+   "wa": 5,
+   "wb": 0,
+   "pa": 110,
+   "pb": 5,
+   "sa": [
+    11,
+    11,
+    11,
+    11,
+    11
+   ],
+   "sb": [
+    3,
+    5,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "id": 11031,
+   "data": "2026-12-21",
+   "a": 509,
+   "b": 474,
+   "wa": 5,
+   "wb": 0,
+   "pa": 90,
+   "pb": 5,
+   "sa": [
+    11,
+    11,
+    11,
+    11,
+    11
+   ],
+   "sb": [
+    9,
+    8,
+    7,
+    3,
+    4
    ]
   }
  ]
